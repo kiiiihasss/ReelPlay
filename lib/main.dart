@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
-void main() {
+Future main() {
+  await dotenv.load(fileName: ".env");
   runApp(const MyApp());
 }
 

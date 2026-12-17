@@ -1,5 +1,5 @@
 {
   "installCommand": "git clone -b stable --depth 1 $(echo aHR0cHM6Ly9naXRodWIuY29tL2ZsdXR0ZXIvZmx1dHRlci5naXQ= | base64 -d) && flutter/bin/flutter config --enable-web",
-  "buildCommand": "flutter/bin/flutter build web --release",
+  "buildCommand": "printf '%s\\n' \"TMDB_READ_ACCES_TOKEN=$TMDB_READ_ACCES_TOKEN\" \"TMDB_API_KEY=$TMDB_API_KEY\" > .env && flutter/bin/flutter build web --release",
   "outputDirectory": "build/web"
 }
